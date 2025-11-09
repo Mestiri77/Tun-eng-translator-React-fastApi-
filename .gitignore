@@ -1,0 +1,10 @@
+/client/node_modules
+
+/server/venv
+
+/server/.env
+
+.pt
+.pth
+__pycache__
+*.log
